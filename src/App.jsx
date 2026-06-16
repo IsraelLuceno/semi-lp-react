@@ -49,8 +49,8 @@ function App() {
             <h2>Aprenda a ajudar o seu time e fazer as granadas certas!</h2>
         </section>
         
+            <h3>Saiba como funciona as suas Granadas</h3>
         <section id="s3" className="s3">
-            <h1>Saiba como funciona as suas Granadas</h1>
             <div className="card">
                 <img src="./smoke.webp" alt=""/>
                 <div className="textcard">
@@ -76,7 +76,7 @@ function App() {
             </div>
 
             <div className="card">
-                <img src="./granada.jpg" alt=""/>
+                <img src="./grenade.webp" alt=""/>
                 <div className="textcard">
                     <h3>Granada</h3>
                     <p>Usado para causar dano no inimigo!</p>
