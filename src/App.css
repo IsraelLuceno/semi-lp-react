@@ -59,7 +59,7 @@ section {
 }
 
 .s1 {
-    background-image: url(./inicial.jpeg);
+    background-image: url(/inicial.jpeg);
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
